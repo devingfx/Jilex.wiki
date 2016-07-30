@@ -4,12 +4,13 @@ Flex way Javascript
 Really early stage of a try to port Flex framework to Javascript and xHTML.
 
 
-1. Quick start
-2. Namespaces
+1. [[Quick start|Quick-start]]
+2. [[Namespaces|Namespaces]]
  1. [[Default namespaces|w3c-ns]]
- 2. Jilex namespace
- 3. Custom namespace
-3. Classes
- 1. Write a component in js
- 2. Write a component with xHTML
-4. Attributes binding
+ 2. [[Jilex namespace|jx-ns]]
+ 3. [[Custom namespace|custom-ns]]
+3. [[Classes|ES6-Classes]]
+4. [[Components|Components]]
+ 1. [[Write a component in js|Javascript-components]]
+ 2. [[Write a component with xHTML|HTML-components]]
+4. [[Attributes binding|Bindings]]
