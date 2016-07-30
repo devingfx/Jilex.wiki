@@ -99,3 +99,8 @@ directly, and Jilex will try to load the rest:
 * ./js/RegExp.js
 * ./js/XML.js
 
+
+> With HTML5 documents you can't use self-closing tag you must close your tags ```<jx:Button></jx:Button>```.
+> And remember the browser will lowercase your tagnames so you have to be carefull of classes naming, as ```ns.Button and ns.ButtOn``` are correctly 2 javascript classes but the corresponding tags ```<ns:Button> and <ns:ButtOn>``` are the same lowercased html tag when parsed ...
+
+@see [[Custom namespace|custom-ns]]
