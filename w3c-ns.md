@@ -78,4 +78,5 @@ or use it directly in xHTML:
 ```xml
 <local:MyComp label="{ LANG == 'fr_FR' ? 'Coucou' : 'Hello' } {person.name}!"/>
 ```
-(see [[Element|element]], [[Custom components|custom-tag]])
+
+@see [[Element|element]], [[Custom components|custom-tag]]
