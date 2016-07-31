@@ -13,4 +13,6 @@ Really early stage of a try to port Flex framework to Javascript and xHTML.
 4. [[Components|Components]]
  1. [[Write a component in js|Javascript-components]]
  2. [[Write a component with xHTML|HTML-components]]
-4. [[Attributes binding|Bindings]]
+5. [[Attributes binding|Bindings]]
+6. [[Debugging|Debugging]]
+7. [[HTML versus xHTML|HTML-vs-xHTML]]
