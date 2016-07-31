@@ -5,6 +5,7 @@ Really early stage of a try to port Flex framework to Javascript and xHTML.
 
 
 1. [[Quick start|Quick-start]]
+1. [[Native DOM changes|Native DOM changes]]
 2. [[Namespaces|Namespaces]]
  1. [[Default namespaces|w3c-ns]]
  2. [[Jilex namespace|jx-ns]]
