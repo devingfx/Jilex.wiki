@@ -28,3 +28,5 @@ Don't hesitate to send PRs according to the roadmap.
 Feel free to participate to this Wiki by creating/editing pages to share your knowledge with everyone!
 
 Thanks !
+
+PS: Please have a look at [Contributor Code-of-Conduct](Contributor-Code-of-Conduct)
