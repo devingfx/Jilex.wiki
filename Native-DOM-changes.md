@@ -79,7 +79,7 @@ class MyButton extends Element {}
 class MyButton extends Node {}
 ```
 
-> Note: subclass must follow the callable later pattern to have no `super()` call because native classes can't be instanciated (see [callable later pattern](wiki/Callable-later-pattern))
+> Note: subclass must follow the callable later pattern to have no `super()` call because native classes can't be instanciated (see [callable later pattern](Callable-later-pattern))
 
 
 ## New inheritance tree
