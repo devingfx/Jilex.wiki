@@ -14,6 +14,9 @@ new html.Style() instanceof html.Style             // true
 // Inheritance
 HTMLElement === html.Element                       // true
 new html.Style() instanceof html.Element           // true
+// Additional use
+node.constructor in html
+html[node.consructor.name]
 ```
 > Note: You can still access these classes with the original name `myDiv instanceof HTMLDivElement`
 
