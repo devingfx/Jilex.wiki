@@ -19,6 +19,8 @@
 - [ ] Attribute bindings
 - [ ] Document import
 - [x] ES6 writen classes
+- [ ] E4X implementation
+  - [ ] With Proxy (see [es6 playground](https://github.com/devingfx/es6))
 
 ### Tests (lack of)
 
