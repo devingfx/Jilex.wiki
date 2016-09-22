@@ -7,6 +7,7 @@
  2. [[Jilex namespace|jx-ns]]
  3. [[Custom namespace|custom-ns]]
 3. [[Classes|ES6-Classes]]
+ 1. [[Callable later pattern|Callable-later-pattern]]
 4. [[Components|Components]]
  1. [[Write a component in js|Javascript-components]]
  2. [[Write a component with xHTML|HTML-components]]
