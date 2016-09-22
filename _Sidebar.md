@@ -14,3 +14,5 @@
 5. [[Attributes binding|Bindings]]
 6. [[Debugging|Debugging]]
 7. [[HTML versus xHTML|HTML-vs-xHTML]]
+1. [[Contribute|Contribute]]
+ 1. [[Code of Conduct|Contributor Code of Conduct]]
