@@ -77,3 +77,74 @@ class MyButton extends Node {}
 ```
 
 > Note: subclass must follow the callable later pattern to have no `super()` call because native classes can't be instanciated (see [callable later pattern]())
+
+
+## New inheritance tree
+
+|              |      |                  |             |               | Changes                      | TODO |
+|--------------|------|------------------|-------------|---------------|------------------------------|------|
+| Natives.Node |      |                  |             |               | Moved                        |      |
+|              | Node |                  |             |               | Brand new class used as shim |      |
+|              |      | Attr             |             |               | 1 getter and 1 method added  |      |
+|              |      | Natives.Element  |             |               | Moved                        |      |
+|              |      |                  | Element     |               | Brand new class used as shim |      |
+|              |      |                  |             | html.Element  | Same as HTMLElement          |      |
+|              |      | Natives.Document |             |               | 1 getter and 1 method added  |      |
+|              |      |                  | Document    |               | Brand new class used as shim | TODO |
+|              |      |                  |             | html.Document |                              | TODO |
+|              |      |                  |             | xml.Document  |                              | TODO |
+|              |      |                  |             | svg.Document  |                              | TODO |
+|              |      | DocumentFragment |             |               | Reparented                   |      |
+|              |      |                  | ShadowRoot  |               |                              |      |
+|              |      | CharacterData    |             |               | Reparented                   |      |
+|              |      |                  | Native.Text |               | Moved                        | TODO |
+|              |      |                  |             | Text          | Brand new class used as shim | TODO |
+|              |      | DocumentType     |             |               | Reparented                   |      |
+
+## Complete changes table
+
+| Class      | Change type      | Definition                                     | Description                                                                  |
+|------------|------------------|------------------------------------------------|------------------------------------------------------------------------------|
+| Attr       | method added     | initialize():Attr                              |                                                                              |
+|            | getter added     | isXmlns:Boolean                                |                                                                              |
+| Node       | constructor      | new Node( [uri:String, ] localName:String )    | Shim replaces native equivalent, respects instanceof                         |
+|            | method added     | applyClass( klass:Function )                   |                                                                              |
+|            | method added     | extends( Class:Function, ...rest )             |                                                                              |
+|            | method added     | cloneNode( recursive:Boolean )                 |                                                                              |
+|            | method added     | merge( object:Object ):Node                    | Experimental, may change name as "merge" is already used often...            |
+|            | method added     | toXMLString():String                           |                                                                              |
+| Document   | method added     | _createStyleImpl()                             | Private will be renamed using internal symbols.                              |
+|            | getter added     | isHtml5:Boolean                                |                                                                              |
+|            | method added     | initialize( root:Element ):Document            | May be renamed/removed                                                       |
+|            | method augmented | createElement( nodeName ):Element              | No signature change. Fix XHTML Documents creating nodes with empty namespace |
+|            | method added     | loadComponent( node:Element, ext:String )      |                                                                              |
+|            | method added     | onComponentLoaded( node:Node, doc:Document )   |                                                                              |
+|            | method augmented | querySelector( selectors:String ):Element      |                                                                              |
+|            | method augmented | querySelectorAll( selectors:String ):Array     | Signature change, a plain Array is returned                                  |
+|            | method added     | $( selectors:String ):Array                    |                                                                              |
+| Element    | constructor      | new Element( [uri:String, ] localName:String ) | Shim replaces native equivalent, respects instanceof                         |
+|            | method augmented | querySelector( selectors:String ):Element      |                                                                              |
+|            | method augmented | querySelectorAll(selectors:String ):Array      | Signature change, a plain Array is returned                                  |
+|            | method augmented | matches(selectors:String ):Boolean             | No signature change. Accepts namespaced selectors `jx|Button`                |
+|            | method added     | $( selectors:String ):Array                    |                                                                              |
+|            | method added     | initialize():Element                           | May be renamed/removed                                                       |
+|            | method added     | addToContext( ctx:Object [, force:Boolean] )   |                                                                              |
+|            | method added     | implementStyle( extendedStyle )                |                                                                              |
+|            | getter added     | style:CSSStyleDeclaration                      | Natives.Element dont have style, only HTMLElement have style                 |
+|            | method added     | replaceWith( node:Element )                    |                                                                              |
+|            | getter added     | xmlns:Object                                   |                                                                              |
+|            | getter added     | namespace:Attr                                 |                                                                              |
+|            | getter added     | namespaceURL:String                            |                                                                              |
+|            | getter added     | url:String                                     |                                                                              |
+|            | method added     | namespaceReadyHandler( e:Event )               | Private will be renamed using internal symbols.                              |
+|            | method added     | readyHandler( e )                              | Private will be renamed using internal symbols.                              |
+|            | method added     | fixForShadowRoot()                             |                                                                              |
+|            | getter added     | isElement:Boolean                              |                                                                              |
+| ShadowRoot | method added     | _createStyleImpl                               | Private will be renamed using internal symbols.                              |
+|            | method added     | preinitialize( root:Element ):ShadowRoot       |                                                                              |
+|            | method added     | initialize( root:Element ):ShadowRoot          |                                                                              |
+|            | method added     | loadComponent( node:Element, ext:String )      |                                                                              |
+|            | method added     | onComponentLoaded( node:Node, doc:Document )   |                                                                              |
+
+
+
