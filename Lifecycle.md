@@ -14,9 +14,11 @@
 ### Element
 
 - just parsed: state unresolved
+- extends with Class or at least Element
 - extended: constructor and parent classes are loaded
 - created: Class method called
   - attributes binded
+  - childs 
 - added:
 - removed:
 
